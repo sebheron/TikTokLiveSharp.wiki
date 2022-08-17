@@ -1,1 +1,0 @@
-Due to popular demand and to answer some common questions, I've decided to put some guides here to help you use TikTokLiveSharp.
